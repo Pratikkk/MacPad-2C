@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		60A211192233445566778899 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 60A111192233445566778899 /* IOKit.framework */; };
+		60A211202233445566778899 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 60A111202233445566778899 /* Carbon.framework */; };
+		60A211212233445566778899 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 60A111212233445566778899 /* CoreGraphics.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		30B05DDE30BBAAA900F371D6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +33,9 @@
 		30B05DCE30BBAAA800F371D6 /* MacPad 2C.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MacPad 2C.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		30B05DDD30BBAAA900F371D6 /* MacPad 2CTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MacPad 2CTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		30B05DE730BBAAA900F371D6 /* MacPad 2CUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MacPad 2CUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		60A111192233445566778899 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		60A111202233445566778899 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		60A111212233445566778899 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +61,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				60A211192233445566778899 /* IOKit.framework in Frameworks */,
+				60A211202233445566778899 /* Carbon.framework in Frameworks */,
+				60A211212233445566778899 /* CoreGraphics.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +91,7 @@
 				30B05DE030BBAAA900F371D6 /* MacPad 2CTests */,
 				30B05DEA30BBAAA900F371D6 /* MacPad 2CUITests */,
 				30B05DCF30BBAAA800F371D6 /* Products */,
+				30B05ED830BBB34C00F371D6 /* Recovered References */,
 			);
 			sourceTree = "<group>";
 		};
@@ -90,6 +103,16 @@
 				30B05DE730BBAAA900F371D6 /* MacPad 2CUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		30B05ED830BBB34C00F371D6 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				60A111192233445566778899 /* IOKit.framework */,
+				60A111202233445566778899 /* Carbon.framework */,
+				60A111212233445566778899 /* CoreGraphics.framework */,
+			);
+			name = "Recovered References";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -394,22 +417,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MacPad 2C/MacPad 2C.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F227RG44R5;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "MacPad 2C/Info.plist";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "catto.MacPad-2C";
+				PRODUCT_BUNDLE_IDENTIFIER = com.pratik.macpad2c;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -426,22 +451,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MacPad 2C/MacPad 2C.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F227RG44R5;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "MacPad 2C/Info.plist";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "catto.MacPad-2C";
+				PRODUCT_BUNDLE_IDENTIFIER = com.pratik.macpad2c;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
